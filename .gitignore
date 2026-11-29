@@ -1,0 +1,14 @@
+# Keys and secrets: never commit
+api_key
+.cmon/
+.env
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
